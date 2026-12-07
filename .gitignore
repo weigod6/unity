@@ -4,8 +4,9 @@
 **/[Oo]bj/
 **/[Ll]ogs/
 **/[Uu]ser[Ss]ettings/
-**/[Bb]uild/
-**/[Bb]uilds/
+# Anchor build outputs: embedded packages can contain legitimate Build/ source folders.
+/Game/[Bb]uild/
+/Game/[Bb]uilds/
 **/[Mm]emoryCaptures/
 **/[Rr]ecordings/
 **/[Cc]aptures/
