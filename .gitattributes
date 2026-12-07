@@ -1,0 +1,10 @@
+# Normalize text in Git; do not force binary Unity assets through text conversion.
+* text=auto
+*.cs text diff=csharp
+*.md text
+*.json text
+*.py text
+*.ps1 text
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf

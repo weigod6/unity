@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "stage": "desktop-prototype-built-and-smoke-tested",
+  "projectPath": "D:/tiganGAME/Game",
+  "targetEditor": "6000.6.12f1",
+  "editorRevision": "ab2f669eaf9f",
+  "coreRules": {
+    "compiled": true,
+    "checks": 46,
+    "passed": 46,
+    "failed": 0
+  },
+  "structure": {
+    "passed": true,
+    "report": "../deliverables/validation/structure.txt"
+  },
+  "unityImport": "passed",
+  "unityFullCompilation": "passed",
+  "unityEditMode": {
+    "tests": 1,
+    "sharedAssertions": 46,
+    "passed": 1,
+    "failed": 0,
+    "result": "../deliverables/validation/editmode.xml"
+  },
+  "unityPlayMode": {
+    "tests": 9,
+    "passed": 9,
+    "failed": 0,
+    "input": "injected HeroFrame poses; real Unity objects",
+    "result": "../deliverables/validation/playmode.xml"
+  },
+  "desktopBuild": {
+    "result": "succeeded",
+    "platform": "Windows x64 Mono Development",
+    "executable": "Builds/Windows/GiantMoment.exe",
+    "log": "../deliverables/validation/build-windows.log"
+  },
+  "standaloneSmoke": {
+    "passed": true,
+    "checks": 12,
+    "exitCode": 0,
+    "input": "injected poses, not OS keyboard/mouse or XR devices",
+    "report": "../deliverables/validation/player/smoke-result.json"
+  },
+  "renderInspection": {
+    "result": "passed",
+    "renderer": "Direct3D 11 / NVIDIA GeForce RTX 4060 Ti",
+    "screenshots": 5,
+    "size": "1440x900",
+    "path": "../deliverables/validation/player",
+    "method": "Unity ScreenCapture in visible standalone player; actual captures inspected",
+    "caveat": "Hidden-window captures were black; final checked run used a visible window."
+  },
+  "manualKeyboardMousePlaythrough": "not-run",
+  "xrHardware": "not-run",
+  "xrStartupEnabled": false,
+  "scope": "one kaiju encounter; procedural geometry; three waves and Blender art deferred",
+  "installation": "user-installed-and-license-entitlement-resolved"
+}

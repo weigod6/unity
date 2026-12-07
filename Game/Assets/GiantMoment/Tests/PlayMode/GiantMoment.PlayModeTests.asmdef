@@ -1,0 +1,6 @@
+{
+  "name": "GiantMoment.PlayModeTests",
+  "references": ["GiantMoment.Core", "GiantMoment.Runtime"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

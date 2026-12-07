@@ -1,0 +1,525 @@
+{
+  "baselineId": "M0-HANDOFF-20261207",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "status": "documentation-prepared-awaiting-unity-chat-acknowledgement",
+  "workspace": "D:/tiganGAME",
+  "unityProject": "D:/tiganGAME/Game",
+  "editor": "6000.6.12f1",
+  "editorRevision": "ab2f669eaf9f",
+  "sourceChangesInHandoff": [],
+  "comparison": "All current Assets/Packages/ProjectSettings/tools files are byte-identical to the previously delivered source archive; this handoff changes documentation only.",
+  "verificationScope": "Existing NUnit XML, smoke JSON and evidence files inspected; no new Unity tests or gameplay sessions executed during documentation handoff.",
+  "previousValidation": {
+    "coreAssertionsPassed": 46,
+    "editModeTestsPassed": 1,
+    "playModeTestsPassed": 9,
+    "standaloneSmokeChecksPassed": 12,
+    "manualKeyboardMousePlaythrough": "not-run",
+    "xrHardware": "not-run"
+  },
+  "sourceFiles": {
+    "Game/Assets/DefaultVolumeProfile.asset": {
+      "sha256": "9c1b3220066230e9de184948e38b0fd004d2738593ee5039c9b875e3e5df974b",
+      "bytes": 20470
+    },
+    "Game/Assets/DefaultVolumeProfile.asset.meta": {
+      "sha256": "24ed927b6d45f3109c28230434a2726f75309347f894419fb962d11d839fd0c7",
+      "bytes": 189
+    },
+    "Game/Assets/GiantMoment/Core/CombatRules.cs": {
+      "sha256": "d2f39815f7c7686bf3e10efbd6464d38b026f86ba24b2b1599c784e09660298a",
+      "bytes": 4840
+    },
+    "Game/Assets/GiantMoment/Core/CombatRules.cs.meta": {
+      "sha256": "8040ee7546afe03390df7902bf5c524ef5bbe3aa20001b03a9a23125cb941d25",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Core/GiantMoment.Core.asmdef": {
+      "sha256": "cb9dc625e5e43d36f5a6b7dd9be57c8d4e1963bc85cd18dad6a0d59cfc7ae302",
+      "bytes": 82
+    },
+    "Game/Assets/GiantMoment/Core/GiantMoment.Core.asmdef.meta": {
+      "sha256": "5ebea1900b079e924464b9f3145740aca7c066a0263dbaefafc02ef2d10a5d9e",
+      "bytes": 110
+    },
+    "Game/Assets/GiantMoment/Core.meta": {
+      "sha256": "266a241f6dd25f85425db6b411f6b491ffe2c9d9589d6ba88cb142bb6f8c2906",
+      "bytes": 116
+    },
+    "Game/Assets/GiantMoment/Editor/GiantMoment.Editor.asmdef": {
+      "sha256": "ec566c70a5178962a07fa32c42d89be3ae8a0d224e6bdb6de365457b1175ca51",
+      "bytes": 352
+    },
+    "Game/Assets/GiantMoment/Editor/GiantMoment.Editor.asmdef.meta": {
+      "sha256": "4703deeff6773803f2b197a89a43cfea0c268d2e2ece7784cf7b986787e5ff69",
+      "bytes": 110
+    },
+    "Game/Assets/GiantMoment/Editor/ProjectSetup.cs": {
+      "sha256": "c865c58e72f48199540ed1a7f8c1c611756f9eb431ebef3d799f5bc08d18e43f",
+      "bytes": 8224
+    },
+    "Game/Assets/GiantMoment/Editor/ProjectSetup.cs.meta": {
+      "sha256": "cceec081d06381ecf11c474d5c87485f110d004ee8ade0f727121c71c1e20022",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Editor.meta": {
+      "sha256": "bc7ca842ae286f68973e736fceaa39212872a1f2a6f92a83e24c7438228d559f",
+      "bytes": 116
+    },
+    "Game/Assets/GiantMoment/Generated/Settings/M0Pipeline.asset": {
+      "sha256": "a2b882d9a59e0a6b2f4b99818d772a840b0e17fa26b2ef187d7fd6919aba1f86",
+      "bytes": 4915
+    },
+    "Game/Assets/GiantMoment/Generated/Settings/M0Pipeline.asset.meta": {
+      "sha256": "0f0da03c692c68aa41ff5c5e577004f1f3a2fe2276032f0afb932244ac6a5a25",
+      "bytes": 189
+    },
+    "Game/Assets/GiantMoment/Generated/Settings/M0Renderer.asset": {
+      "sha256": "5f76d49465357b3b21ed72f542d3f45b4cc054400d2fece1cde5b6965cb081f2",
+      "bytes": 1880
+    },
+    "Game/Assets/GiantMoment/Generated/Settings/M0Renderer.asset.meta": {
+      "sha256": "66bc58be6861b2384fece7e3a859caa9958ea394b89e7d018009690766f480e9",
+      "bytes": 189
+    },
+    "Game/Assets/GiantMoment/Generated/Settings.meta": {
+      "sha256": "5cc8159deaac6e6bb6d94ae2ddde13cde1b8c8da7a246b2ba82966223b7adfc3",
+      "bytes": 172
+    },
+    "Game/Assets/GiantMoment/Generated.meta": {
+      "sha256": "32eaa3673d393383df55f83769e27a5c7a0075a22fd12e35c18841f98b6dff97",
+      "bytes": 172
+    },
+    "Game/Assets/GiantMoment/Runtime/DemoBootstrap.cs": {
+      "sha256": "0896865d7b6e6f3ddbffd44bd923a034268d0f00f2fc93e9fc7cd95f54b7e3e2",
+      "bytes": 16283
+    },
+    "Game/Assets/GiantMoment/Runtime/DemoBootstrap.cs.meta": {
+      "sha256": "fba1dde4776b4baf3135a2b1d3db9abff52acd195bbe19cd8aa2cd160ffc512d",
+      "bytes": 240
+    },
+    "Game/Assets/GiantMoment/Runtime/DemoConfig.cs": {
+      "sha256": "2c497c80ae2ffa2a82194613bfb8fd9be01dd112e9cbb52b6e7f7dcc769d64e3",
+      "bytes": 431
+    },
+    "Game/Assets/GiantMoment/Runtime/DemoConfig.cs.meta": {
+      "sha256": "3ea97af7605a3429bb659a498e048031f881decf92ac5b0cb5c1083ee886971a",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Runtime/DevelopmentSmoke.cs": {
+      "sha256": "fd7c8aa896942791bd634413a7fb1ec77fb25d6f3310deedfbb6e71ab88d21b9",
+      "bytes": 4545
+    },
+    "Game/Assets/GiantMoment/Runtime/DevelopmentSmoke.cs.meta": {
+      "sha256": "d12fbf8acaf5d2cb85978c37c5df58ca80085cb87fee4b014b0aba7abf0be573",
+      "bytes": 59
+    },
+    "Game/Assets/GiantMoment/Runtime/GameHud.cs": {
+      "sha256": "da6f04e15d731203e73031b0fde3f7b00e2c648e7586efc9c854b3a2ebf831ac",
+      "bytes": 7844
+    },
+    "Game/Assets/GiantMoment/Runtime/GameHud.cs.meta": {
+      "sha256": "0f093d834a18a2db6c45dda2367f627593bc5f723d8ff2637a76f4fa877ab120",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Runtime/GeometryWorld.cs": {
+      "sha256": "2917c5fc1e4f921c5778d9f406b270318f4d772fac3519bf92b03f5c2358fd9a",
+      "bytes": 10492
+    },
+    "Game/Assets/GiantMoment/Runtime/GeometryWorld.cs.meta": {
+      "sha256": "498b9d0a12a00dfb2e60f27edbbcedb5b58fcc80e380d75cd94d9b8a7d6de568",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Runtime/GiantMoment.Runtime.asmdef": {
+      "sha256": "63c49db8fc07147a2cb30cd6c09ef579f402e0337f878f2ba9ceadc59765b3f1",
+      "bytes": 106
+    },
+    "Game/Assets/GiantMoment/Runtime/GiantMoment.Runtime.asmdef.meta": {
+      "sha256": "c87233e7c9f62d6228c52063e2453e2a8ffddf248fb11caa683effaec2a1c996",
+      "bytes": 110
+    },
+    "Game/Assets/GiantMoment/Runtime/HeroInput.cs": {
+      "sha256": "b80256154a462b816975c044a892765fd72c53d002df93f0d8e62e7225c800b7",
+      "bytes": 8428
+    },
+    "Game/Assets/GiantMoment/Runtime/HeroInput.cs.meta": {
+      "sha256": "b3e47ce468d388dd4606c5dc8774626719fcdf9645296b142e9acac969b9b58d",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Runtime/PrototypeAudio.cs": {
+      "sha256": "11594eda6c076601f7968d2aa3c09613b6f1e3684f6104faa541deb6f1dc30f4",
+      "bytes": 2114
+    },
+    "Game/Assets/GiantMoment/Runtime/PrototypeAudio.cs.meta": {
+      "sha256": "11dea7b3041bc0f1a19e5327287e047a70c7ff96177633725b5d40e2fdba71d6",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Runtime.meta": {
+      "sha256": "54c2c4545e1b4a8ae2a709a7da34bf22f953652ad23226a5f81d502c12d6f3e8",
+      "bytes": 116
+    },
+    "Game/Assets/GiantMoment/Scenes/M0.unity": {
+      "sha256": "f1a4a882bb73fea2bca6b7d84e1f74010d033133cbf6c3c0a3d84813df606487",
+      "bytes": 1219
+    },
+    "Game/Assets/GiantMoment/Scenes/M0.unity.meta": {
+      "sha256": "fb4dd9c526a0d01f0596bdd5980da83ba1bafad867bff514411d2dee93863165",
+      "bytes": 152
+    },
+    "Game/Assets/GiantMoment/Scenes.meta": {
+      "sha256": "9a544df1db96b4d5dba87adb8de3521434811c78c83baf4536748715036fe5d7",
+      "bytes": 116
+    },
+    "Game/Assets/GiantMoment/Tests/EditMode/CoreChecks.cs": {
+      "sha256": "fac44c50619d7ee005c134998b3f75acbcf402857dd1437b427f2e9766c3be55",
+      "bytes": 5940
+    },
+    "Game/Assets/GiantMoment/Tests/EditMode/CoreChecks.cs.meta": {
+      "sha256": "e774aa28096d49c548a411b6a106c46d7977861120671ed77a7174c60379675c",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Tests/EditMode/CoreRulesTests.cs": {
+      "sha256": "bec7088921181e36522d775664f773368b37c5b19947b31b9be7191278f82175",
+      "bytes": 334
+    },
+    "Game/Assets/GiantMoment/Tests/EditMode/CoreRulesTests.cs.meta": {
+      "sha256": "19cbf4a28870aff2abe81428f9a3caf14e66a33ea49d3d11b6ef108f19597598",
+      "bytes": 163
+    },
+    "Game/Assets/GiantMoment/Tests/EditMode/GiantMoment.Tests.asmdef": {
+      "sha256": "440baac2283c6d445713ed78b4139066184c86e30bc65d32f0f9b6a3579a4370",
+      "bytes": 234
+    },
+    "Game/Assets/GiantMoment/Tests/EditMode/GiantMoment.Tests.asmdef.meta": {
+      "sha256": "61a56e09af8cba12dd336e41491379d66030b540c31da82dd30fc33d65132c50",
+      "bytes": 110
+    },
+    "Game/Assets/GiantMoment/Tests/EditMode.meta": {
+      "sha256": "565af43281db47a1e3a1036d12e674120300b1c5cde3186810c8d9ed13072e20",
+      "bytes": 116
+    },
+    "Game/Assets/GiantMoment/Tests/PlayMode/EncounterTests.cs": {
+      "sha256": "42342000a08a704cfb6886275e368613f6ecfe4dae3f6c5ebd4110e996cfd2bf",
+      "bytes": 5010
+    },
+    "Game/Assets/GiantMoment/Tests/PlayMode/EncounterTests.cs.meta": {
+      "sha256": "7530517d677f560ea4da8a1753eda1f727c25dcfbd37b035fd90e26defaadb01",
+      "bytes": 59
+    },
+    "Game/Assets/GiantMoment/Tests/PlayMode/GiantMoment.PlayModeTests.asmdef": {
+      "sha256": "7bc3fc53bc77444c6712bba45fe60284306533d00f5a7a54dc2a3de89a579cb0",
+      "bytes": 201
+    },
+    "Game/Assets/GiantMoment/Tests/PlayMode/GiantMoment.PlayModeTests.asmdef.meta": {
+      "sha256": "9069677443c492aded6b2dbf6c52a549b770bef6b7e0cbf424e966758fae4b23",
+      "bytes": 166
+    },
+    "Game/Assets/GiantMoment/Tests/PlayMode.meta": {
+      "sha256": "52fe18567916b853b291f0c460ddecf0c2960a156142f9ac6e5e9ac3236f922e",
+      "bytes": 172
+    },
+    "Game/Assets/GiantMoment/Tests.meta": {
+      "sha256": "9612a2e12cd909fc2bbfefc0d68727cbc79a6bde35c8774da621c4c76be9273d",
+      "bytes": 116
+    },
+    "Game/Assets/GiantMoment.meta": {
+      "sha256": "a38d84565400bd7abde23b23b507eb4b290868ec1d2429ba8b6c4dc4bf4fc92b",
+      "bytes": 116
+    },
+    "Game/Assets/UniversalRenderPipelineGlobalSettings.asset": {
+      "sha256": "53b9c00bf3e991f9ac8c2b595e55488ca027a607e477ea7a3d257a791872f2e0",
+      "bytes": 29143
+    },
+    "Game/Assets/UniversalRenderPipelineGlobalSettings.asset.meta": {
+      "sha256": "e9b7edd508f0cab13f0609a83e3b5baaa3966fbc98160e4908bbaa7cf7c1dfb7",
+      "bytes": 189
+    },
+    "Game/Assets/XR/Loaders/OpenXRLoader.asset": {
+      "sha256": "3dade780ddfc9ef1e12c3275788df48569ad586f9310d96cd91105e1c5739a7a",
+      "bytes": 452
+    },
+    "Game/Assets/XR/Loaders/OpenXRLoader.asset.meta": {
+      "sha256": "36590e480b0a2518d150ee46eded9378a1e06c8f74e11bd835b6527b485a7f1f",
+      "bytes": 189
+    },
+    "Game/Assets/XR/Loaders.meta": {
+      "sha256": "520c0ebb32d8f17180f59830b4bc3766022e9f25cd5ff67fb7a06d816e0878a7",
+      "bytes": 172
+    },
+    "Game/Assets/XR/Settings/OpenXR Editor Settings.asset": {
+      "sha256": "0a04d3014504fca0e88ace93470aa51e1a00f408d631b5b34860128fd79ec2ca",
+      "bytes": 581
+    },
+    "Game/Assets/XR/Settings/OpenXR Editor Settings.asset.meta": {
+      "sha256": "b730870c2a9a271414f659d547b8256eb4b8dbe88c1f856123853cd2855ee9ff",
+      "bytes": 189
+    },
+    "Game/Assets/XR/Settings/OpenXR Package Settings.asset": {
+      "sha256": "585557c49d9bf538cfda4e4c4ceaae3f523c373e8c011adc5ec17fe85a820e7c",
+      "bytes": 20694
+    },
+    "Game/Assets/XR/Settings/OpenXR Package Settings.asset.meta": {
+      "sha256": "88fb5218bae757475b25b04b395688373648c832ee58695f74e59410df16e74e",
+      "bytes": 189
+    },
+    "Game/Assets/XR/Settings.meta": {
+      "sha256": "3877017e272110aa2054c06c626dcd287e2d874c2135cc8e454448f8abbda97c",
+      "bytes": 172
+    },
+    "Game/Assets/XR/XRGeneralSettingsPerBuildTarget.asset": {
+      "sha256": "6d9186dbe3b63c22e9e8c6c89758a37ebd8a2ee9dd3cd3ff57b9800d700d1af4",
+      "bytes": 558
+    },
+    "Game/Assets/XR/XRGeneralSettingsPerBuildTarget.asset.meta": {
+      "sha256": "88b4fee16ad955e27091fc009edfc2954e3fb34da1d60ef4359c95ad9b08bb4d",
+      "bytes": 189
+    },
+    "Game/Assets/XR.meta": {
+      "sha256": "0ca95d55bed04bf3793cd19af2fd395a2fb0211ef74d516f3da778c6f03662e6",
+      "bytes": 172
+    },
+    "Game/Assets/XRI/Settings/Resources/InteractionLayerSettings.asset": {
+      "sha256": "d816024d94d3969237a90ec80d77de13341bf0ddb75527649922a391745000a6",
+      "bytes": 685
+    },
+    "Game/Assets/XRI/Settings/Resources/InteractionLayerSettings.asset.meta": {
+      "sha256": "0e24689e69fdc290e1b5929c6ef971d995da92a5657f027f4d60c1e6ed443cf3",
+      "bytes": 189
+    },
+    "Game/Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset": {
+      "sha256": "2bcf4032dccdb60972e9a9f19b35b47f0979f7f25fab94f56dbbb3ff767218a8",
+      "bytes": 664
+    },
+    "Game/Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset.meta": {
+      "sha256": "50debe018024af75a9b7f600e122dfda44cc445b3251469864ae58a9ac8e178d",
+      "bytes": 189
+    },
+    "Game/Assets/XRI/Settings/Resources/XRInteractionRuntimeSettings.asset": {
+      "sha256": "621eee77a77bddd458addfb2c4e4264786b5eb846d5882ad45ee3fcd58084210",
+      "bytes": 650
+    },
+    "Game/Assets/XRI/Settings/Resources/XRInteractionRuntimeSettings.asset.meta": {
+      "sha256": "82fbd7ab08a113670f1e02cc5b36eed5af622e954cfbc53b86d751bd30eaa13f",
+      "bytes": 189
+    },
+    "Game/Assets/XRI/Settings/Resources.meta": {
+      "sha256": "9c4671c53dd7721e405e5ed88213a3bda0445e23ee0715fefb0d185744854f07",
+      "bytes": 172
+    },
+    "Game/Assets/XRI/Settings/XRInteractionEditorSettings.asset": {
+      "sha256": "476c223ec4af4a61805c100afb7436fee514d610affe4682328e13ab2e9989b2",
+      "bytes": 552
+    },
+    "Game/Assets/XRI/Settings/XRInteractionEditorSettings.asset.meta": {
+      "sha256": "8c0c76803cecaebea11fe8bc46731af6c08226a3ee169042a01ad5041c4560ab",
+      "bytes": 189
+    },
+    "Game/Assets/XRI/Settings.meta": {
+      "sha256": "e5cb529f45d39127f5fb65fc3079d3750b0350d55d532324d3df07cfe491c731",
+      "bytes": 172
+    },
+    "Game/Assets/XRI.meta": {
+      "sha256": "0bee4ca207722eeb78b90491ac5f75dee02635c4b05ada0ec6a8e4e4578755ac",
+      "bytes": 172
+    },
+    "Game/Packages/manifest.json": {
+      "sha256": "647bcecc70a50cd3a8fc58ba3451903ebb14d3b5c5125c856169febb976f66f0",
+      "bytes": 1784
+    },
+    "Game/Packages/packages-lock.json": {
+      "sha256": "3f67ec684886a2e643cf469d5bffe7741c4b74ec27ae7e557a3185608ab33a7f",
+      "bytes": 12465
+    },
+    "Game/ProjectSettings/AudioManager.asset": {
+      "sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729",
+      "bytes": 523
+    },
+    "Game/ProjectSettings/ClusterInputManager.asset": {
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623",
+      "bytes": 114
+    },
+    "Game/ProjectSettings/DynamicsManager.asset": {
+      "sha256": "785919ec02924b9125bd572087d9e3ceb1844b1cceb3ff6144c1c1f56cd79047",
+      "bytes": 1575
+    },
+    "Game/ProjectSettings/EditorBuildSettings.asset": {
+      "sha256": "bcbcd786729e947cef8aa36a39f1d1de6577e60ac91976878e4fcbc111279c94",
+      "bytes": 473
+    },
+    "Game/ProjectSettings/EditorSettings.asset": {
+      "sha256": "4b842c80c4e630b6cb5416b817aba84b97014072e1ab555b08742344687ccdf5",
+      "bytes": 1691
+    },
+    "Game/ProjectSettings/GraphicsSettings.asset": {
+      "sha256": "15e6812c3db768444fd552cf83f3f3d2b31163385ad4fa5934bcbd218be8ddef",
+      "bytes": 3149
+    },
+    "Game/ProjectSettings/InputManager.asset": {
+      "sha256": "d0f454ddb880912abcae92e3e12957a7446786ba89e24937e019ff3bbc0d4300",
+      "bytes": 5816
+    },
+    "Game/ProjectSettings/MemorySettings.asset": {
+      "sha256": "25fb3fdd1ce94347ccdcf23d5d5e446055ca81d8b3756a7df85d614645a71ac4",
+      "bytes": 1265
+    },
+    "Game/ProjectSettings/MultiplayerManager.asset": {
+      "sha256": "aba89fd1a1ddad182727ad82727e536d27372e90328a8196da2a4560398983dd",
+      "bytes": 157
+    },
+    "Game/ProjectSettings/NavMeshAreas.asset": {
+      "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658",
+      "bytes": 1361
+    },
+    "Game/ProjectSettings/Physics2DSettings.asset": {
+      "sha256": "7280037ac908e26d4519825446c92c80a8520308016b171522760b535aadcbc0",
+      "bytes": 1863
+    },
+    "Game/ProjectSettings/PhysicsCoreProjectSettings2D.asset": {
+      "sha256": "bedc5339a832c60dc3f11b84abc4f4384dbfa20b0cd9ad6c444b907e751fc35e",
+      "bytes": 151
+    },
+    "Game/ProjectSettings/PresetManager.asset": {
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c",
+      "bytes": 146
+    },
+    "Game/ProjectSettings/ProjectAuditorSettings.asset": {
+      "sha256": "9e68444b9bda981e2927a98df9edf69ea88362f0c6b7f3c81b39b9d515d2a416",
+      "bytes": 1036
+    },
+    "Game/ProjectSettings/ProjectSettings.asset": {
+      "sha256": "59ec69e8e7c866b45097b1b9f03b0fe2f21e274d0a683bfbddffcd61c09c6362",
+      "bytes": 20722
+    },
+    "Game/ProjectSettings/ProjectVersion.txt": {
+      "sha256": "c5877303dc0e5ec121d2d263354fcb4ee88255d6ab6abc6baac66952a64b486b",
+      "bytes": 85
+    },
+    "Game/ProjectSettings/QualitySettings.asset": {
+      "sha256": "c89737f41c71ec692e4bdf36614a51c4396a7066702d70415ad5f9b1aaa53c45",
+      "bytes": 9858
+    },
+    "Game/ProjectSettings/SceneTemplateSettings.json": {
+      "sha256": "bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a",
+      "bytes": 3535
+    },
+    "Game/ProjectSettings/ShaderGraphSettings.asset": {
+      "sha256": "6fead5a816c4eed70f224d5472340ecf1ea0b4de4f87d5926bb17fa10ffb3dc9",
+      "bytes": 633
+    },
+    "Game/ProjectSettings/TagManager.asset": {
+      "sha256": "996628fdc904025b83606bbfbda4fe08c0bbe916475146110e77cdc2f22c2013",
+      "bytes": 443
+    },
+    "Game/ProjectSettings/TimeManager.asset": {
+      "sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287",
+      "bytes": 305
+    },
+    "Game/ProjectSettings/UnityConnectSettings.asset": {
+      "sha256": "bfd9b4ad7ba0f6044f0957cd427df1d8e49dcf9453fdfc35dac74c64bbffa8f3",
+      "bytes": 1191
+    },
+    "Game/ProjectSettings/VersionControlSettings.asset": {
+      "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b",
+      "bytes": 172
+    },
+    "Game/ProjectSettings/VFXManager.asset": {
+      "sha256": "d2937fe93ff49c2ce60f888056b70ebc0a1df7dd5e22dab3fa41678c2a3f3858",
+      "bytes": 558
+    },
+    "Game/tools/CoreTestMain.cs": {
+      "sha256": "1f5d757f6a4e559308f8950e8a898af7574096bb71c78e9a7802c5524bad1faa",
+      "bytes": 348
+    },
+    "Game/tools/Open-Project.ps1": {
+      "sha256": "74c1aab4384002285b80818dba632909846e60b6388d63307d93935633bec6d2",
+      "bytes": 772
+    },
+    "Game/tools/Test-Core.ps1": {
+      "sha256": "62767b049e0e773e95a957a3ec295201cbcaaf3026a46d281b21bb99a4c6a17e",
+      "bytes": 1079
+    },
+    "Game/tools/Validate-Unity.ps1": {
+      "sha256": "ed4f19c03bf1e71c555f8cc9b7852b40481d60ced302173b3fb466b72276f15c",
+      "bytes": 1143
+    },
+    "Game/tools/validate_project.py": {
+      "sha256": "b0a05522596bbdfe00d2742d0e034ddbe40b9f12574eb07ed3e4bb2a153101d3",
+      "bytes": 3634
+    }
+  },
+  "evidenceFiles": {
+    "Game/VALIDATION.json": {
+      "sha256": "bc0a86562ef7174ad17d573b38a2f9bbe1ca9fd626eb12f2cea0efbf1485ceef",
+      "bytes": 1981
+    },
+    "deliverables/core-test-results.txt": {
+      "sha256": "0fb51892587e2bbdf2648b2dd51d9580f9c616553565dde4a52d2030fe1765df",
+      "bytes": 1761
+    },
+    "deliverables/validation/editmode.xml": {
+      "sha256": "b9fd0dd4615477e867a478b512f2da2da95a74b8cb7b2f7a988a1bed1d1fc01a",
+      "bytes": 3219
+    },
+    "deliverables/validation/playmode.xml": {
+      "sha256": "f924bc1a15035d4c074743dc0c2ceee291d36a448fa9681cbc5ff33c9182579f",
+      "bytes": 8227
+    },
+    "deliverables/validation/structure.txt": {
+      "sha256": "88ec4a2b3937262a28a4ea003456efadda38e9c505b8cfc8f11f8ef324f51875",
+      "bytes": 14779
+    },
+    "deliverables/validation/build-windows.log": {
+      "sha256": "72ebd3702822d962fefb26645bb548854e4b73a478a4a3edec3f80c3cdcdaa5a",
+      "bytes": 70792
+    },
+    "deliverables/validation/player.log": {
+      "sha256": "00daee41e7c03905924c6316f65c97dd24352c9178d8058db184e15ebebf29cf",
+      "bytes": 20048
+    },
+    "deliverables/validation/player/smoke-result.json": {
+      "sha256": "0a0c4c1629a3eb4ee2257c27c7b2903e074a6a44ea0f516858fbf678459a510c",
+      "bytes": 77
+    },
+    "deliverables/validation/player/01-ready.png": {
+      "sha256": "99f150d712502216f7216fa36003e8d67daaec9756c68006cd4dce86d471cbdd",
+      "bytes": 191011
+    },
+    "deliverables/validation/player/02-guard.png": {
+      "sha256": "8d12b3082ad7cb5bbc41bbf3b2bff6aaa0d3e0b1da525f8205c4fd4918d77815",
+      "bytes": 162211
+    },
+    "deliverables/validation/player/03-defeat.png": {
+      "sha256": "c231f33e797382a99df0e1ffe8eadf6c56217272c4796475b69a0cb365aebf00",
+      "bytes": 202251
+    },
+    "deliverables/validation/player/04-victory.png": {
+      "sha256": "848032d302ac96dc10593271b6fa7c5ab22d0cec16677e112baa634f8809129c",
+      "bytes": 170620
+    },
+    "deliverables/validation/player/05-gameplay.png": {
+      "sha256": "166ab67923e58ab692c297f9c5efe6b03f13e55c702266a7b1fb7803da199d68",
+      "bytes": 159785
+    }
+  },
+  "artifactFiles": {
+    "Game/Builds/Windows/GiantMoment.exe": {
+      "sha256": "3a9073f129fe258ba3b631b86ffae05a5fdac95dbdfc90289107fd89284b0af2",
+      "bytes": 667136
+    },
+    "Game/Builds/Windows/UnityPlayer.dll": {
+      "sha256": "c0506821b4386ee60cff6a4b06f8d0c180d504a6e14fdead39180e114361d329",
+      "bytes": 92113328
+    },
+    "deliverables/GiantMoment-M0-Windows.zip": {
+      "sha256": "2f07b99e8f1fb9e9debe0af7cf76a5311ff30fbb094571f5f741143e3f52e4ad",
+      "bytes": 71078540
+    }
+  },
+  "notes": [
+    "Paths are workspace-relative unless explicitly absolute.",
+    "File changes after this snapshot must be reviewed, not automatically overwritten.",
+    "Source archive is not hashed here to avoid self-reference; it will include this snapshot and handoff documents.",
+    "No Git commit baseline exists in workspace root or Game; this snapshot is not a substitute for version control."
+  ]
+}

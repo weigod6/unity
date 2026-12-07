@@ -1,0 +1,48 @@
+PASS stillness stays at minimum
+PASS still world advances slowly
+PASS deliberate movement approaches normal time
+PASS pause has zero step
+PASS invalid tracking has zero step
+PASS zero dt does not advance
+PASS large discontinuity rebases
+PASS invalid speeds cannot poison clock
+PASS negative dt is rejected
+PASS explicit debug override is normal time
+PASS reset clears elapsed and scale
+PASS smoothing is frame-rate independent
+PASS integrated time stays close across frame rates
+PASS no intent means no punch
+PASS slow movement is not a punch
+PASS miss does not consume punch
+PASS valid punch registers
+PASS contact cannot damage each frame
+PASS release re-arms punch
+PASS NaN velocity cannot punch
+PASS sweep catches fast crossing
+PASS sweep behind start is rejected
+PASS stationary inside hits
+PASS stationary outside misses
+PASS negative radius is rejected
+PASS guard in front resolves before body
+PASS beam pose accepts hands near chest
+PASS beam pose rejects separated hands
+PASS beam pose rejects hands behind head
+PASS beam pose rejects hands far to side
+PASS ready is not active
+PASS start initializes resources
+PASS pause disables actions
+PASS beam spends once
+PASS block records without damage
+PASS first hit applies
+PASS same-frame hit is debounced
+PASS later hit applies
+PASS lethal hit ends play
+PASS ended combat cannot damage enemy
+PASS restart restores all resources
+PASS negative world time is rejected
+PASS negative damage is rejected
+PASS punch records and damages
+PASS beam damage does not count as punch
+PASS enemy health clamps and victory ends play
+CHECKS 46; FAILED 0
+Only pure C# rules were compiled and tested. Unity runtime, rendering, packages and XR are NOT verified by this command.

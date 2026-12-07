@@ -1,0 +1,15 @@
+{
+  "name": "GiantMoment.Tests",
+  "references": [
+    "GiantMoment.Core"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

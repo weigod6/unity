@@ -1,0 +1,7 @@
+{
+  "name": "GiantMoment.Runtime",
+  "references": [
+    "GiantMoment.Core",
+    "Unity.InputSystem"
+  ]
+}

@@ -1,0 +1,247 @@
+PASS required Assets/GiantMoment/Scenes/M0.unity
+PASS required Assets/GiantMoment/Runtime/DemoBootstrap.cs
+PASS required Assets/GiantMoment/Core/CombatRules.cs
+PASS required Assets/GiantMoment/Editor/ProjectSetup.cs
+PASS required Packages/manifest.json
+PASS required ProjectSettings/ProjectVersion.txt
+PASS required README.zh-CN.md
+PASS XRI baseline pinned
+PASS URP baseline pinned
+PASS no floating direct dependencies
+PASS five isolated assemblies
+PASS core does not reference Unity engine
+PASS editor assembly excluded from players
+PASS valid GUID Assets\DefaultVolumeProfile.asset.meta
+PASS unique GUID 248501f06e64a8047baee9879893c849
+PASS valid GUID Assets\GiantMoment.meta
+PASS unique GUID b20c15928626b54909c5778bb5dd6fb6
+PASS valid GUID Assets\UniversalRenderPipelineGlobalSettings.asset.meta
+PASS unique GUID 3a3fe624bbd67384a95e231b2da46818
+PASS valid GUID Assets\XR.meta
+PASS unique GUID 762a054826f37ca40866f7d99964e052
+PASS valid GUID Assets\XRI.meta
+PASS unique GUID 340e51e5e7f66fa42a04d748f6fdb717
+PASS valid GUID Assets\GiantMoment\Core.meta
+PASS unique GUID 437a382730077281e171e4dfc6965da9
+PASS valid GUID Assets\GiantMoment\Editor.meta
+PASS unique GUID 79521db395c851835b86c50937da1f9a
+PASS valid GUID Assets\GiantMoment\Generated.meta
+PASS unique GUID 1f295352a66125f488973e2a9711a491
+PASS valid GUID Assets\GiantMoment\Runtime.meta
+PASS unique GUID 58b44e61d98da26435ab5c03c232b6da
+PASS valid GUID Assets\GiantMoment\Scenes.meta
+PASS unique GUID 0c00d434dca5c9bad7a1a93af4322248
+PASS valid GUID Assets\GiantMoment\Tests.meta
+PASS unique GUID 973892639839cbfedf3259b1f2c7f045
+PASS valid GUID Assets\XR\Loaders.meta
+PASS unique GUID 7fd8acbdf9750324799545633600174b
+PASS valid GUID Assets\XR\Settings.meta
+PASS unique GUID c99c7a659ffebf340bd44900eeeea93d
+PASS valid GUID Assets\XR\XRGeneralSettingsPerBuildTarget.asset.meta
+PASS unique GUID 6cbce453b61b0174281e07b1de7c2f50
+PASS valid GUID Assets\XRI\Settings.meta
+PASS unique GUID e3f3d98d7ed845e4e8565bdd0deb181a
+PASS valid GUID Assets\GiantMoment\Core\CombatRules.cs.meta
+PASS unique GUID 11f5e339925e81d370f82e05597a15b9
+PASS valid GUID Assets\GiantMoment\Core\GiantMoment.Core.asmdef.meta
+PASS unique GUID a17707095bf2468d247afca463bdca0c
+PASS valid GUID Assets\GiantMoment\Editor\GiantMoment.Editor.asmdef.meta
+PASS unique GUID 7cea12ef1cd95918343ba9fbfb51f2be
+PASS valid GUID Assets\GiantMoment\Editor\ProjectSetup.cs.meta
+PASS unique GUID f17af188c89827f8a716737f216f6917
+PASS valid GUID Assets\GiantMoment\Generated\Settings.meta
+PASS unique GUID 1d5e8bfa57247174fa79c97f57685d29
+PASS valid GUID Assets\GiantMoment\Runtime\DemoBootstrap.cs.meta
+PASS unique GUID 20261207000000000000000000000002
+PASS valid GUID Assets\GiantMoment\Runtime\DemoConfig.cs.meta
+PASS unique GUID db591bfa777cbced4af1978d73b955ca
+PASS valid GUID Assets\GiantMoment\Runtime\DevelopmentSmoke.cs.meta
+PASS unique GUID 615ede124b8ed5747a5ceb89cd0d6ac4
+PASS valid GUID Assets\GiantMoment\Runtime\GameHud.cs.meta
+PASS unique GUID f04c9a5673905039ad445e7c392bc643
+PASS valid GUID Assets\GiantMoment\Runtime\GeometryWorld.cs.meta
+PASS unique GUID 30f5c49f8e2b90e320b1d1198081efdf
+PASS valid GUID Assets\GiantMoment\Runtime\GiantMoment.Runtime.asmdef.meta
+PASS unique GUID c996a4e0a712b4190078323438e0835c
+PASS valid GUID Assets\GiantMoment\Runtime\HeroInput.cs.meta
+PASS unique GUID 91d2e65008085ba137db1366895cb599
+PASS valid GUID Assets\GiantMoment\Runtime\PrototypeAudio.cs.meta
+PASS unique GUID 68cc3e11ed570d66cd23604f65fc878e
+PASS valid GUID Assets\GiantMoment\Scenes\M0.unity.meta
+PASS unique GUID 20261207000000000000000000000001
+PASS valid GUID Assets\GiantMoment\Tests\EditMode.meta
+PASS unique GUID bb62c257a7e8e12a3ce9fe55b2498473
+PASS valid GUID Assets\GiantMoment\Tests\PlayMode.meta
+PASS unique GUID 5c22e480750f68249b2f9c56339f255d
+PASS valid GUID Assets\GiantMoment\Generated\Settings\M0Pipeline.asset.meta
+PASS unique GUID 41463e67392c78841875bf13dffbc7a8
+PASS valid GUID Assets\GiantMoment\Generated\Settings\M0Renderer.asset.meta
+PASS unique GUID 4b234573045151e448bfd80d87116578
+PASS valid GUID Assets\GiantMoment\Tests\EditMode\CoreChecks.cs.meta
+PASS unique GUID 1f19aa0b845bcae1f2dd09438339a3bd
+PASS valid GUID Assets\GiantMoment\Tests\EditMode\CoreRulesTests.cs.meta
+PASS unique GUID 0b61e491aadcb6529e3e43e537abc890
+PASS valid GUID Assets\GiantMoment\Tests\EditMode\GiantMoment.Tests.asmdef.meta
+PASS unique GUID b588a08fa47e6a46d73a1ecc53344c3d
+PASS valid GUID Assets\GiantMoment\Tests\PlayMode\EncounterTests.cs.meta
+PASS unique GUID 5e3af8e912590a44ba137faf2afdf92b
+PASS valid GUID Assets\GiantMoment\Tests\PlayMode\GiantMoment.PlayModeTests.asmdef.meta
+PASS unique GUID c27f30d289846d545a6fd8d3356cf822
+PASS valid GUID Assets\XR\Loaders\OpenXRLoader.asset.meta
+PASS unique GUID 8a94043df422ae443817970f3e9903e2
+PASS valid GUID Assets\XR\Settings\OpenXR Editor Settings.asset.meta
+PASS unique GUID 11cd652e4509f284ebbb561bb0369869
+PASS valid GUID Assets\XR\Settings\OpenXR Package Settings.asset.meta
+PASS unique GUID 7bfdf5954168b714b949955bffc95146
+PASS valid GUID Assets\XRI\Settings\Resources.meta
+PASS unique GUID ab54ef13f0e75e74d8dda7aec6442b88
+PASS valid GUID Assets\XRI\Settings\XRInteractionEditorSettings.asset.meta
+PASS unique GUID 915bd701797e36e4fa973ad054ead9e0
+PASS valid GUID Assets\XRI\Settings\Resources\InteractionLayerSettings.asset.meta
+PASS unique GUID 36ac2176985139b4493b2d2ac0ace63c
+PASS valid GUID Assets\XRI\Settings\Resources\XRDeviceSimulatorSettings.asset.meta
+PASS unique GUID e51636b3c59ca71469063dc36e27d3cf
+PASS valid GUID Assets\XRI\Settings\Resources\XRInteractionRuntimeSettings.asset.meta
+PASS unique GUID a232bde8decf41b4d942254a8d2b40b4
+PASS scene bootstrap script reference resolves
+PASS build scene GUID resolves
+PASS meta exists Assets\DefaultVolumeProfile.asset
+PASS meta exists Assets\UniversalRenderPipelineGlobalSettings.asset
+PASS meta exists Assets\XR\XRGeneralSettingsPerBuildTarget.asset
+PASS meta exists Assets\GiantMoment\Core\CombatRules.cs
+PASS meta exists Assets\GiantMoment\Core\GiantMoment.Core.asmdef
+PASS meta exists Assets\GiantMoment\Editor\GiantMoment.Editor.asmdef
+PASS meta exists Assets\GiantMoment\Editor\ProjectSetup.cs
+PASS meta exists Assets\GiantMoment\Runtime\DemoBootstrap.cs
+PASS meta exists Assets\GiantMoment\Runtime\DemoConfig.cs
+PASS meta exists Assets\GiantMoment\Runtime\DevelopmentSmoke.cs
+PASS meta exists Assets\GiantMoment\Runtime\GameHud.cs
+PASS meta exists Assets\GiantMoment\Runtime\GeometryWorld.cs
+PASS meta exists Assets\GiantMoment\Runtime\GiantMoment.Runtime.asmdef
+PASS meta exists Assets\GiantMoment\Runtime\HeroInput.cs
+PASS meta exists Assets\GiantMoment\Runtime\PrototypeAudio.cs
+PASS meta exists Assets\GiantMoment\Scenes\M0.unity
+PASS meta exists Assets\GiantMoment\Generated\Settings\M0Pipeline.asset
+PASS meta exists Assets\GiantMoment\Generated\Settings\M0Renderer.asset
+PASS meta exists Assets\GiantMoment\Tests\EditMode\CoreChecks.cs
+PASS meta exists Assets\GiantMoment\Tests\EditMode\CoreRulesTests.cs
+PASS meta exists Assets\GiantMoment\Tests\EditMode\GiantMoment.Tests.asmdef
+PASS meta exists Assets\GiantMoment\Tests\PlayMode\EncounterTests.cs
+PASS meta exists Assets\GiantMoment\Tests\PlayMode\GiantMoment.PlayModeTests.asmdef
+PASS meta exists Assets\XR\Loaders\OpenXRLoader.asset
+PASS meta exists Assets\XR\Settings\OpenXR Editor Settings.asset
+PASS meta exists Assets\XR\Settings\OpenXR Package Settings.asset
+PASS meta exists Assets\XRI\Settings\XRInteractionEditorSettings.asset
+PASS meta exists Assets\XRI\Settings\Resources\InteractionLayerSettings.asset
+PASS meta exists Assets\XRI\Settings\Resources\XRDeviceSimulatorSettings.asset
+PASS meta exists Assets\XRI\Settings\Resources\XRInteractionRuntimeSettings.asset
+PASS no null bytes Assets\DefaultVolumeProfile.asset
+PASS no null bytes Assets\DefaultVolumeProfile.asset.meta
+PASS no null bytes Assets\GiantMoment.meta
+PASS no null bytes Assets\UniversalRenderPipelineGlobalSettings.asset
+PASS no null bytes Assets\UniversalRenderPipelineGlobalSettings.asset.meta
+PASS no null bytes Assets\XR.meta
+PASS no null bytes Assets\XRI.meta
+PASS no null bytes Assets\GiantMoment\Core.meta
+PASS no null bytes Assets\GiantMoment\Editor.meta
+PASS no null bytes Assets\GiantMoment\Generated.meta
+PASS no null bytes Assets\GiantMoment\Runtime.meta
+PASS no null bytes Assets\GiantMoment\Scenes.meta
+PASS no null bytes Assets\GiantMoment\Tests.meta
+PASS no null bytes Assets\XR\Loaders.meta
+PASS no null bytes Assets\XR\Settings.meta
+PASS no null bytes Assets\XR\XRGeneralSettingsPerBuildTarget.asset
+PASS no null bytes Assets\XR\XRGeneralSettingsPerBuildTarget.asset.meta
+PASS no null bytes Assets\XRI\Settings.meta
+PASS no null bytes Assets\GiantMoment\Core\CombatRules.cs
+PASS no null bytes Assets\GiantMoment\Core\CombatRules.cs.meta
+PASS no null bytes Assets\GiantMoment\Core\GiantMoment.Core.asmdef
+PASS no null bytes Assets\GiantMoment\Core\GiantMoment.Core.asmdef.meta
+PASS no null bytes Assets\GiantMoment\Editor\GiantMoment.Editor.asmdef
+PASS no null bytes Assets\GiantMoment\Editor\GiantMoment.Editor.asmdef.meta
+PASS no null bytes Assets\GiantMoment\Editor\ProjectSetup.cs
+PASS no null bytes Assets\GiantMoment\Editor\ProjectSetup.cs.meta
+PASS no null bytes Assets\GiantMoment\Generated\Settings.meta
+PASS no null bytes Assets\GiantMoment\Runtime\DemoBootstrap.cs
+PASS no null bytes Assets\GiantMoment\Runtime\DemoBootstrap.cs.meta
+PASS no null bytes Assets\GiantMoment\Runtime\DemoConfig.cs
+PASS no null bytes Assets\GiantMoment\Runtime\DemoConfig.cs.meta
+PASS no null bytes Assets\GiantMoment\Runtime\DevelopmentSmoke.cs
+PASS no null bytes Assets\GiantMoment\Runtime\DevelopmentSmoke.cs.meta
+PASS no null bytes Assets\GiantMoment\Runtime\GameHud.cs
+PASS no null bytes Assets\GiantMoment\Runtime\GameHud.cs.meta
+PASS no null bytes Assets\GiantMoment\Runtime\GeometryWorld.cs
+PASS no null bytes Assets\GiantMoment\Runtime\GeometryWorld.cs.meta
+PASS no null bytes Assets\GiantMoment\Runtime\GiantMoment.Runtime.asmdef
+PASS no null bytes Assets\GiantMoment\Runtime\GiantMoment.Runtime.asmdef.meta
+PASS no null bytes Assets\GiantMoment\Runtime\HeroInput.cs
+PASS no null bytes Assets\GiantMoment\Runtime\HeroInput.cs.meta
+PASS no null bytes Assets\GiantMoment\Runtime\PrototypeAudio.cs
+PASS no null bytes Assets\GiantMoment\Runtime\PrototypeAudio.cs.meta
+PASS no null bytes Assets\GiantMoment\Scenes\M0.unity
+PASS no null bytes Assets\GiantMoment\Scenes\M0.unity.meta
+PASS no null bytes Assets\GiantMoment\Tests\EditMode.meta
+PASS no null bytes Assets\GiantMoment\Tests\PlayMode.meta
+PASS no null bytes Assets\GiantMoment\Generated\Settings\M0Pipeline.asset
+PASS no null bytes Assets\GiantMoment\Generated\Settings\M0Pipeline.asset.meta
+PASS no null bytes Assets\GiantMoment\Generated\Settings\M0Renderer.asset
+PASS no null bytes Assets\GiantMoment\Generated\Settings\M0Renderer.asset.meta
+PASS no null bytes Assets\GiantMoment\Tests\EditMode\CoreChecks.cs
+PASS no null bytes Assets\GiantMoment\Tests\EditMode\CoreChecks.cs.meta
+PASS no null bytes Assets\GiantMoment\Tests\EditMode\CoreRulesTests.cs
+PASS no null bytes Assets\GiantMoment\Tests\EditMode\CoreRulesTests.cs.meta
+PASS no null bytes Assets\GiantMoment\Tests\EditMode\GiantMoment.Tests.asmdef
+PASS no null bytes Assets\GiantMoment\Tests\EditMode\GiantMoment.Tests.asmdef.meta
+PASS no null bytes Assets\GiantMoment\Tests\PlayMode\EncounterTests.cs
+PASS no null bytes Assets\GiantMoment\Tests\PlayMode\EncounterTests.cs.meta
+PASS no null bytes Assets\GiantMoment\Tests\PlayMode\GiantMoment.PlayModeTests.asmdef
+PASS no null bytes Assets\GiantMoment\Tests\PlayMode\GiantMoment.PlayModeTests.asmdef.meta
+PASS no null bytes Assets\XR\Loaders\OpenXRLoader.asset
+PASS no null bytes Assets\XR\Loaders\OpenXRLoader.asset.meta
+PASS no null bytes Assets\XR\Settings\OpenXR Editor Settings.asset
+PASS no null bytes Assets\XR\Settings\OpenXR Editor Settings.asset.meta
+PASS no null bytes Assets\XR\Settings\OpenXR Package Settings.asset
+PASS no null bytes Assets\XR\Settings\OpenXR Package Settings.asset.meta
+PASS no null bytes Assets\XRI\Settings\Resources.meta
+PASS no null bytes Assets\XRI\Settings\XRInteractionEditorSettings.asset
+PASS no null bytes Assets\XRI\Settings\XRInteractionEditorSettings.asset.meta
+PASS no null bytes Assets\XRI\Settings\Resources\InteractionLayerSettings.asset
+PASS no null bytes Assets\XRI\Settings\Resources\InteractionLayerSettings.asset.meta
+PASS no null bytes Assets\XRI\Settings\Resources\XRDeviceSimulatorSettings.asset
+PASS no null bytes Assets\XRI\Settings\Resources\XRDeviceSimulatorSettings.asset.meta
+PASS no null bytes Assets\XRI\Settings\Resources\XRInteractionRuntimeSettings.asset
+PASS no null bytes Assets\XRI\Settings\Resources\XRInteractionRuntimeSettings.asset.meta
+PASS no null bytes Packages\manifest.json
+PASS no null bytes Packages\packages-lock.json
+PASS no null bytes ProjectSettings\AudioManager.asset
+PASS no null bytes ProjectSettings\ClusterInputManager.asset
+PASS no null bytes ProjectSettings\DynamicsManager.asset
+PASS no null bytes ProjectSettings\EditorBuildSettings.asset
+PASS no null bytes ProjectSettings\EditorSettings.asset
+PASS no null bytes ProjectSettings\GraphicsSettings.asset
+PASS no null bytes ProjectSettings\InputManager.asset
+PASS no null bytes ProjectSettings\MemorySettings.asset
+PASS no null bytes ProjectSettings\MultiplayerManager.asset
+PASS no null bytes ProjectSettings\NavMeshAreas.asset
+PASS no null bytes ProjectSettings\Physics2DSettings.asset
+PASS no null bytes ProjectSettings\PhysicsCoreProjectSettings2D.asset
+PASS no null bytes ProjectSettings\PresetManager.asset
+PASS no null bytes ProjectSettings\ProjectAuditorSettings.asset
+PASS no null bytes ProjectSettings\ProjectSettings.asset
+PASS no null bytes ProjectSettings\ProjectVersion.txt
+PASS no null bytes ProjectSettings\QualitySettings.asset
+PASS no null bytes ProjectSettings\SceneTemplateSettings.json
+PASS no null bytes ProjectSettings\ShaderGraphSettings.asset
+PASS no null bytes ProjectSettings\TagManager.asset
+PASS no null bytes ProjectSettings\TimeManager.asset
+PASS no null bytes ProjectSettings\UnityConnectSettings.asset
+PASS no null bytes ProjectSettings\VersionControlSettings.asset
+PASS no null bytes ProjectSettings\VFXManager.asset
+PASS no null bytes tools\CoreTestMain.cs
+PASS no null bytes tools\Open-Project.ps1
+PASS no null bytes tools\Test-Core.ps1
+PASS no null bytes tools\Validate-Unity.ps1
+PASS no null bytes tools\validate_project.py
+PASS XR usage namespace explicitly aliased
+STRUCTURAL FAILURES: 0
+Structural checks only; see VALIDATION.json for execution results.

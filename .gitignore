@@ -1,0 +1,62 @@
+# Unity-generated files (the Unity project lives in Game/)
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+**/[Cc]aptures/
+**/Assets/AssetStoreTools*
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.unitypackage
+
+# IDE / OS / local automation state
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.suo
+*.user
+*.userprefs
+*.tmp
+*.log
+*.pid
+/.codex/
+
+# Python / downloaded tooling environments
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/node_modules/
+
+# Local credentials and signing material (never publish)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+
+# Local deliverables: preserve only small historical handoff/test records.
+# Builds, archives, third-party source checkouts and machine-specific probes stay local.
+/deliverables/*
+!/deliverables/handoff/
+!/deliverables/core-test-results.txt
+!/deliverables/structure-check-results.txt
